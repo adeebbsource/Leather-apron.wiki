@@ -9,7 +9,7 @@ Welcome to the Leather-apron wiki!
 Understanding the critical role of welders leather aprons in providing essential protection in welding environments
 Highlighting the specific needs and preferences of welders in terms of material quality, coverage, and functionality
 Discussing the key features to consider when selecting a welders leather apron, such as flame resistance, durability, and adjustable straps
-Reviewing top-rated[welders leather apron](https://leatherapron.shop/leather-welding-apron/)available in the market, examining their design, performance, and safety features
+Reviewing top-rated[welders leather apron] (https://leatherapron.shop/leather-welding-apron/) available in the market, examining their design, performance, and safety features
 
  ![](https://leatherapron.shop/wp-content/uploads/2021/10/22.jpg.webp)
 
